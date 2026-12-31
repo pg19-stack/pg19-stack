@@ -8,7 +8,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://northern-ledger.gargpulkit19.chatgpt.site/"><img src="https://pg19-stack.github.io/PGs-Portfolio/assets/work/northern-ledger.jpg" alt="Northern Ledger"></a><br><b><a href="https://github.com/pg19-stack/northern-ledger-banking-strategy-game">Northern Ledger</a></b>: run a Canadian bank for eight quarters</td>
+<td width="50%" valign="top"><a href="https://northern-ledger.gargpulkit19.chatgpt.site/#journey"><img src="https://raw.githubusercontent.com/pg19-stack/pg19-stack/main/assets/northern-ledger-v2.jpg" alt="Northern Ledger V2 strategy journey with four playable roles"></a><br><b><a href="https://github.com/pg19-stack/northern-ledger-banking-strategy-game">Northern Ledger V2</a></b> · <a href="https://northern-ledger.gargpulkit19.chatgpt.site/">Run a Canadian bank</a> for eight quarters or <a href="https://northern-ledger.gargpulkit19.chatgpt.site/#journey">play four linked missions</a> in digital insurance, AI, HR and technology.</td>
 <td width="50%" valign="top"><a href="https://pg19-stack.github.io/ai-work-samples/brief-checker/"><img src="https://pg19-stack.github.io/PGs-Portfolio/assets/work/brief-checker.jpg" alt="Board brief checker"></a><br><b><a href="https://github.com/pg19-stack/ai-work-samples/tree/main/brief-checker">Board brief checker</a></b>: tests every number in a brief against its source</td>
 </tr>
 <tr>
